@@ -55,7 +55,7 @@ Hardening SSH access on a Linux VM using key-based authentication, TOTP multi-fa
 ### VM snapshot
 
 Take a snapshot **before** changing security-critical settings so you can roll back if SSH locks you out.
-
+ 
 **VirtualBox GUI**
 
 1. Shut the VM down (`sudo poweroff`) or keep it running for a live snapshot.
