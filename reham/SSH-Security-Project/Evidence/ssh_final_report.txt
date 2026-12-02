@@ -1,0 +1,41 @@
+# general
+(gen) banner: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+(gen) software: OpenSSH 9.6p1
+(gen) compatibility: OpenSSH 8.5+, Dropbear SSH 2018.76+
+(gen) compression: enabled (zlib@openssh.com)
+
+# key exchange algorithms
+(kex) sntrup761x25519-sha512@openssh.com  -- [info] available since OpenSSH 8.5
+(kex) curve25519-sha256                   -- [info] available since OpenSSH 7.4, Dropbear SSH 2018.76
+                                          `- [info] default key exchange since OpenSSH 6.4
+(kex) curve25519-sha256@libssh.org        -- [info] available since OpenSSH 6.4, Dropbear SSH 2013.62
+                                          `- [info] default key exchange since OpenSSH 6.4
+(kex) ext-info-s                          -- [info] pseudo-algorithm that denotes the peer supports RFC8308 extensions
+(kex) kex-strict-s-v00@openssh.com        -- [info] pseudo-algorithm that denotes the peer supports a stricter key exchange method as a counter-measure to the Terrapin attack (CVE-2023-48795)
+
+# host-key algorithms
+(key) rsa-sha2-512 (3072-bit)             -- [info] available since OpenSSH 7.2
+(key) rsa-sha2-256 (3072-bit)             -- [info] available since OpenSSH 7.2
+(key) ssh-ed25519                         -- [info] available since OpenSSH 6.5
+
+# encryption algorithms (ciphers)
+(enc) aes256-gcm@openssh.com              -- [info] available since OpenSSH 6.2
+(enc) aes128-gcm@openssh.com              -- [info] available since OpenSSH 6.2
+
+# message authentication code algorithms
+(mac) hmac-sha2-512-etm@openssh.com       -- [info] available since OpenSSH 6.2
+(mac) hmac-sha2-256-etm@openssh.com       -- [info] available since OpenSSH 6.2
+(mac) umac-128-etm@openssh.com            -- [info] available since OpenSSH 6.2
+
+# fingerprints
+(fin) ssh-ed25519: SHA256:F6fOlolZQP+2lmxhkP0PsQPqeFU+oapKIAuEw3n2ERM
+(fin) ssh-rsa: SHA256:REZGiN+17wJ1UHjfAOM+wem6emcNmxJoml0WSpMHWoo
+
+# algorithm recommendations (for OpenSSH 9.6)
+(rec) +aes128-ctr                         -- enc algorithm to append 
+(rec) +aes192-ctr                         -- enc algorithm to append 
+(rec) +aes256-ctr                         -- enc algorithm to append 
+(rec) +diffie-hellman-group-exchange-sha256-- kex algorithm to append 
+(rec) +diffie-hellman-group16-sha512      -- kex algorithm to append 
+(rec) +diffie-hellman-group18-sha512      -- kex algorithm to append 
+
